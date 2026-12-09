@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-analyzer"
+version = "1.0.0"
+description = "Find attacks in SSH auth logs and web server access logs, mapped to MITRE ATT&CK."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+logscan = "log_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["log_analyzer"]

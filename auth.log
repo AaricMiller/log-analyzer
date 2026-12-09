@@ -1,0 +1,280 @@
+Mar 14 00:00:00 web01 CRON[64656]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 00:15:00 web01 CRON[11195]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 00:30:00 web01 CRON[4667]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 00:45:00 web01 CRON[42544]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 01:00:00 web01 CRON[31232]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 01:15:00 web01 CRON[23760]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 01:30:00 web01 CRON[25932]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 01:45:00 web01 CRON[5483]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 02:00:00 web01 CRON[14658]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 02:14:03 web01 sshd[10144]: Failed password for root from 203.0.113.45 port 55477 ssh2
+Mar 14 02:14:05 web01 sshd[39086]: Failed password for root from 203.0.113.45 port 63048 ssh2
+Mar 14 02:14:10 web01 sshd[42909]: Failed password for root from 203.0.113.45 port 42815 ssh2
+Mar 14 02:14:15 web01 sshd[44712]: Failed password for root from 203.0.113.45 port 37450 ssh2
+Mar 14 02:14:18 web01 sshd[4424]: Failed password for root from 203.0.113.45 port 49745 ssh2
+Mar 14 02:14:23 web01 sshd[24308]: Failed password for root from 203.0.113.45 port 43924 ssh2
+Mar 14 02:14:27 web01 sshd[39008]: Failed password for root from 203.0.113.45 port 48138 ssh2
+Mar 14 02:14:29 web01 sshd[34149]: Failed password for root from 203.0.113.45 port 39996 ssh2
+Mar 14 02:14:31 web01 sshd[20415]: Failed password for root from 203.0.113.45 port 62523 ssh2
+Mar 14 02:14:33 web01 sshd[10708]: Failed password for root from 203.0.113.45 port 39744 ssh2
+Mar 14 02:14:33 web01 sshd[6264]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 60533 ssh2]
+Mar 14 02:14:38 web01 sshd[49181]: Failed password for root from 203.0.113.45 port 59986 ssh2
+Mar 14 02:14:40 web01 sshd[52820]: Failed password for root from 203.0.113.45 port 41486 ssh2
+Mar 14 02:14:43 web01 sshd[16535]: Failed password for root from 203.0.113.45 port 40638 ssh2
+Mar 14 02:14:46 web01 sshd[47587]: Failed password for root from 203.0.113.45 port 32772 ssh2
+Mar 14 02:14:51 web01 sshd[47700]: Failed password for root from 203.0.113.45 port 60209 ssh2
+Mar 14 02:14:56 web01 sshd[50305]: Failed password for root from 203.0.113.45 port 50113 ssh2
+Mar 14 02:15:00 web01 CRON[24096]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 02:15:00 web01 sshd[46298]: Failed password for root from 203.0.113.45 port 31642 ssh2
+Mar 14 02:15:05 web01 sshd[52918]: Failed password for root from 203.0.113.45 port 53139 ssh2
+Mar 14 02:15:07 web01 sshd[6319]: Failed password for root from 203.0.113.45 port 41134 ssh2
+Mar 14 02:15:09 web01 sshd[42301]: Failed password for root from 203.0.113.45 port 49612 ssh2
+Mar 14 02:15:09 web01 sshd[11284]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 42697 ssh2]
+Mar 14 02:15:12 web01 sshd[6130]: Failed password for root from 203.0.113.45 port 36982 ssh2
+Mar 14 02:15:15 web01 sshd[38845]: Failed password for root from 203.0.113.45 port 56521 ssh2
+Mar 14 02:15:18 web01 sshd[29221]: Failed password for root from 203.0.113.45 port 33858 ssh2
+Mar 14 02:15:21 web01 sshd[22515]: Failed password for root from 203.0.113.45 port 57243 ssh2
+Mar 14 02:15:26 web01 sshd[49795]: Failed password for root from 203.0.113.45 port 61004 ssh2
+Mar 14 02:15:29 web01 sshd[5834]: Failed password for root from 203.0.113.45 port 34841 ssh2
+Mar 14 02:15:31 web01 sshd[24652]: Failed password for root from 203.0.113.45 port 38923 ssh2
+Mar 14 02:15:35 web01 sshd[2814]: Failed password for root from 203.0.113.45 port 54814 ssh2
+Mar 14 02:15:37 web01 sshd[4879]: Failed password for root from 203.0.113.45 port 46026 ssh2
+Mar 14 02:15:39 web01 sshd[63814]: Failed password for root from 203.0.113.45 port 56099 ssh2
+Mar 14 02:15:39 web01 sshd[35213]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 48241 ssh2]
+Mar 14 02:15:43 web01 sshd[46188]: Failed password for root from 203.0.113.45 port 40218 ssh2
+Mar 14 02:15:45 web01 sshd[20620]: Failed password for root from 203.0.113.45 port 57153 ssh2
+Mar 14 02:15:50 web01 sshd[3534]: Failed password for root from 203.0.113.45 port 54351 ssh2
+Mar 14 02:15:54 web01 sshd[50550]: Failed password for root from 203.0.113.45 port 30844 ssh2
+Mar 14 02:15:56 web01 sshd[50772]: Failed password for root from 203.0.113.45 port 35845 ssh2
+Mar 14 02:15:58 web01 sshd[53487]: Failed password for root from 203.0.113.45 port 54516 ssh2
+Mar 14 02:16:03 web01 sshd[27030]: Failed password for root from 203.0.113.45 port 57637 ssh2
+Mar 14 02:16:08 web01 sshd[1787]: Failed password for root from 203.0.113.45 port 41385 ssh2
+Mar 14 02:16:13 web01 sshd[13420]: Failed password for root from 203.0.113.45 port 42042 ssh2
+Mar 14 02:16:15 web01 sshd[13391]: Failed password for root from 203.0.113.45 port 57856 ssh2
+Mar 14 02:16:15 web01 sshd[64331]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 35775 ssh2]
+Mar 14 02:16:18 web01 sshd[15553]: Failed password for root from 203.0.113.45 port 57386 ssh2
+Mar 14 02:16:20 web01 sshd[33863]: Failed password for root from 203.0.113.45 port 44647 ssh2
+Mar 14 02:16:23 web01 sshd[2335]: Failed password for root from 203.0.113.45 port 58627 ssh2
+Mar 14 02:16:28 web01 sshd[36826]: Failed password for root from 203.0.113.45 port 64270 ssh2
+Mar 14 02:16:32 web01 sshd[47783]: Failed password for root from 203.0.113.45 port 36835 ssh2
+Mar 14 02:16:36 web01 sshd[4388]: Failed password for root from 203.0.113.45 port 48449 ssh2
+Mar 14 02:16:41 web01 sshd[55217]: Failed password for root from 203.0.113.45 port 54037 ssh2
+Mar 14 02:16:45 web01 sshd[51933]: Failed password for root from 203.0.113.45 port 31619 ssh2
+Mar 14 02:16:49 web01 sshd[60871]: Failed password for root from 203.0.113.45 port 51664 ssh2
+Mar 14 02:16:52 web01 sshd[59704]: Failed password for root from 203.0.113.45 port 36782 ssh2
+Mar 14 02:16:52 web01 sshd[46665]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 31786 ssh2]
+Mar 14 02:16:54 web01 sshd[46179]: Failed password for root from 203.0.113.45 port 56357 ssh2
+Mar 14 02:16:59 web01 sshd[53485]: Failed password for root from 203.0.113.45 port 32518 ssh2
+Mar 14 02:17:04 web01 sshd[43206]: Failed password for root from 203.0.113.45 port 30007 ssh2
+Mar 14 02:17:06 web01 sshd[48250]: Failed password for root from 203.0.113.45 port 58444 ssh2
+Mar 14 02:17:11 web01 sshd[22061]: Failed password for root from 203.0.113.45 port 35399 ssh2
+Mar 14 02:17:16 web01 sshd[63681]: Failed password for root from 203.0.113.45 port 63496 ssh2
+Mar 14 02:17:19 web01 sshd[31106]: Failed password for root from 203.0.113.45 port 35866 ssh2
+Mar 14 02:17:23 web01 sshd[3117]: Failed password for root from 203.0.113.45 port 54365 ssh2
+Mar 14 02:17:26 web01 sshd[8058]: Failed password for root from 203.0.113.45 port 39578 ssh2
+Mar 14 02:17:29 web01 sshd[11735]: Failed password for root from 203.0.113.45 port 56786 ssh2
+Mar 14 02:17:29 web01 sshd[14195]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 38901 ssh2]
+Mar 14 02:17:33 web01 sshd[32739]: Failed password for root from 203.0.113.45 port 55324 ssh2
+Mar 14 02:17:37 web01 sshd[25469]: Failed password for root from 203.0.113.45 port 34591 ssh2
+Mar 14 02:17:40 web01 sshd[55020]: Failed password for root from 203.0.113.45 port 40714 ssh2
+Mar 14 02:17:45 web01 sshd[53714]: Failed password for root from 203.0.113.45 port 47611 ssh2
+Mar 14 02:17:47 web01 sshd[32743]: Failed password for root from 203.0.113.45 port 48415 ssh2
+Mar 14 02:17:51 web01 sshd[48935]: Failed password for root from 203.0.113.45 port 39913 ssh2
+Mar 14 02:17:53 web01 sshd[58346]: Failed password for root from 203.0.113.45 port 43421 ssh2
+Mar 14 02:17:56 web01 sshd[10954]: Failed password for root from 203.0.113.45 port 40689 ssh2
+Mar 14 02:17:58 web01 sshd[4644]: Failed password for root from 203.0.113.45 port 30148 ssh2
+Mar 14 02:18:01 web01 sshd[9103]: Failed password for root from 203.0.113.45 port 53050 ssh2
+Mar 14 02:18:01 web01 sshd[14057]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 50310 ssh2]
+Mar 14 02:18:03 web01 sshd[48888]: Disconnecting authenticating user root 203.0.113.45 port 41022: Too many authentication failures [preauth]
+Mar 14 02:30:00 web01 CRON[44067]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 02:45:00 web01 CRON[45358]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 03:00:00 web01 CRON[43188]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 03:02:11 web01 sshd[8960]: Failed password for deploy from 192.0.2.77 port 63528 ssh2
+Mar 14 03:02:51 web01 sshd[34048]: Failed password for deploy from 192.0.2.77 port 40008 ssh2
+Mar 14 03:03:23 web01 sshd[44837]: Failed password for deploy from 192.0.2.77 port 52736 ssh2
+Mar 14 03:03:56 web01 sshd[51857]: Failed password for deploy from 192.0.2.77 port 31147 ssh2
+Mar 14 03:04:45 web01 sshd[7111]: Failed password for deploy from 192.0.2.77 port 49853 ssh2
+Mar 14 03:05:17 web01 sshd[41877]: Failed password for deploy from 192.0.2.77 port 55435 ssh2
+Mar 14 03:05:53 web01 sshd[51280]: Failed password for deploy from 192.0.2.77 port 60001 ssh2
+Mar 14 03:06:13 web01 sshd[5093]: Failed password for deploy from 192.0.2.77 port 36707 ssh2
+Mar 14 03:07:02 web01 sshd[51719]: Failed password for deploy from 192.0.2.77 port 45362 ssh2
+Mar 14 03:07:26 web01 sshd[46896]: Failed password for deploy from 192.0.2.77 port 45175 ssh2
+Mar 14 03:07:48 web01 sshd[49186]: Failed password for deploy from 192.0.2.77 port 31787 ssh2
+Mar 14 03:08:38 web01 sshd[60475]: Failed password for deploy from 192.0.2.77 port 33631 ssh2
+Mar 14 03:09:17 web01 sshd[39292]: Failed password for deploy from 192.0.2.77 port 33003 ssh2
+Mar 14 03:10:07 web01 sshd[41328]: Failed password for deploy from 192.0.2.77 port 64218 ssh2
+Mar 14 03:12:45 web01 sshd[51780]: Accepted password for deploy from 192.0.2.77 port 50813 ssh2
+Mar 14 03:12:45 web01 sshd[11108]: pam_unix(sshd:session): session opened for user deploy(uid=1005) by (uid=0)
+Mar 14 03:15:00 web01 CRON[40384]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 03:30:00 web01 CRON[18279]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 03:45:00 web01 CRON[48014]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 04:00:00 web01 CRON[15008]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 04:15:00 web01 CRON[13551]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 04:30:00 web01 CRON[9921]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 04:45:00 web01 CRON[32723]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 05:00:00 web01 CRON[26681]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 05:15:00 web01 CRON[41184]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 05:30:00 web01 CRON[29153]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 05:45:00 web01 CRON[37229]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 06:00:00 web01 CRON[17572]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 06:15:00 web01 CRON[11467]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 06:30:00 web01 CRON[15512]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 06:45:00 web01 CRON[47622]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 07:00:00 web01 CRON[56225]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 07:15:00 web01 CRON[22872]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 07:30:00 web01 CRON[26752]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 07:45:00 web01 CRON[41918]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 08:00:00 web01 CRON[13748]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 08:15:00 web01 CRON[53558]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 08:30:00 web01 CRON[50986]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 08:45:00 web01 CRON[63762]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 09:00:00 web01 CRON[41953]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 09:15:00 web01 CRON[61920]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 09:30:00 web01 CRON[28363]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 09:45:00 web01 CRON[62234]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 10:00:00 web01 CRON[11426]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 10:15:00 web01 CRON[48048]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 10:30:00 web01 CRON[31750]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 10:45:00 web01 CRON[41761]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 11:00:00 web01 CRON[46721]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 11:15:00 web01 CRON[42233]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 11:28:34 web01 sshd[37342]: Accepted publickey for carol from 192.168.1.52 port 33515 ssh2
+Mar 14 11:28:34 web01 sshd[10827]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Mar 14 11:28:47 web01 sshd[1816]: Accepted publickey for bob from 192.168.1.34 port 50596 ssh2
+Mar 14 11:28:47 web01 sshd[53127]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Mar 14 11:29:04 web01 sudo[28987]:    carol : TTY=pts/0 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 11:29:17 web01 sudo[62398]:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 11:30:00 web01 CRON[22081]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 11:40:00 web01 sshd[38503]: Invalid user admin from 198.51.100.23 port 64413
+Mar 14 11:40:02 web01 sshd[61497]: Failed password for invalid user admin from 198.51.100.23 port 64413 ssh2
+Mar 14 11:40:44 web01 sshd[6938]: Invalid user admin from 198.51.100.23 port 56455
+Mar 14 11:40:46 web01 sshd[14080]: Failed password for invalid user admin from 198.51.100.23 port 56455 ssh2
+Mar 14 11:41:15 web01 sshd[62810]: Invalid user test from 198.51.100.23 port 44192
+Mar 14 11:41:17 web01 sshd[46968]: Failed password for invalid user test from 198.51.100.23 port 44192 ssh2
+Mar 14 11:42:08 web01 sshd[48451]: Invalid user test from 198.51.100.23 port 33721
+Mar 14 11:42:10 web01 sshd[61284]: Failed password for invalid user test from 198.51.100.23 port 33721 ssh2
+Mar 14 11:42:43 web01 sshd[37434]: Invalid user oracle from 198.51.100.23 port 49401
+Mar 14 11:42:45 web01 sshd[21770]: Failed password for invalid user oracle from 198.51.100.23 port 49401 ssh2
+Mar 14 11:43:21 web01 sshd[60970]: Invalid user ubuntu from 198.51.100.23 port 49061
+Mar 14 11:43:23 web01 sshd[3837]: Failed password for invalid user ubuntu from 198.51.100.23 port 49061 ssh2
+Mar 14 11:43:57 web01 sshd[22010]: Invalid user ubuntu from 198.51.100.23 port 57555
+Mar 14 11:43:59 web01 sshd[23302]: Failed password for invalid user ubuntu from 198.51.100.23 port 57555 ssh2
+Mar 14 11:44:22 web01 sshd[3263]: Invalid user postgres from 198.51.100.23 port 48054
+Mar 14 11:44:24 web01 sshd[58369]: Failed password for invalid user postgres from 198.51.100.23 port 48054 ssh2
+Mar 14 11:45:00 web01 CRON[3580]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 11:45:02 web01 sshd[62272]: Invalid user postgres from 198.51.100.23 port 33270
+Mar 14 11:45:04 web01 sshd[10163]: Failed password for invalid user postgres from 198.51.100.23 port 33270 ssh2
+Mar 14 11:45:49 web01 sshd[43166]: Invalid user git from 198.51.100.23 port 62680
+Mar 14 11:45:51 web01 sshd[53053]: Failed password for invalid user git from 198.51.100.23 port 62680 ssh2
+Mar 14 11:46:45 web01 sshd[12091]: Invalid user git from 198.51.100.23 port 52518
+Mar 14 11:46:47 web01 sshd[40410]: Failed password for invalid user git from 198.51.100.23 port 52518 ssh2
+Mar 14 11:47:29 web01 sshd[5827]: Invalid user pi from 198.51.100.23 port 58833
+Mar 14 11:47:31 web01 sshd[39303]: Failed password for invalid user pi from 198.51.100.23 port 58833 ssh2
+Mar 14 11:48:01 web01 sshd[14612]: Invalid user user from 198.51.100.23 port 50340
+Mar 14 11:48:03 web01 sshd[53049]: Failed password for invalid user user from 198.51.100.23 port 50340 ssh2
+Mar 14 11:48:54 web01 sshd[45319]: Invalid user user from 198.51.100.23 port 62081
+Mar 14 11:48:56 web01 sshd[41174]: Failed password for invalid user user from 198.51.100.23 port 62081 ssh2
+Mar 14 11:49:53 web01 sshd[47920]: Invalid user ftpuser from 198.51.100.23 port 59681
+Mar 14 11:49:55 web01 sshd[39798]: Failed password for invalid user ftpuser from 198.51.100.23 port 59681 ssh2
+Mar 14 11:50:21 web01 sshd[25809]: Invalid user ftpuser from 198.51.100.23 port 55655
+Mar 14 11:50:23 web01 sshd[49899]: Failed password for invalid user ftpuser from 198.51.100.23 port 55655 ssh2
+Mar 14 11:51:05 web01 sshd[18142]: Invalid user support from 198.51.100.23 port 34996
+Mar 14 11:51:07 web01 sshd[22675]: Failed password for invalid user support from 198.51.100.23 port 34996 ssh2
+Mar 14 11:51:33 web01 sshd[47676]: Invalid user guest from 198.51.100.23 port 47737
+Mar 14 11:51:35 web01 sshd[35320]: Failed password for invalid user guest from 198.51.100.23 port 47737 ssh2
+Mar 14 11:52:09 web01 sshd[7580]: Invalid user guest from 198.51.100.23 port 36946
+Mar 14 11:52:11 web01 sshd[41788]: Failed password for invalid user guest from 198.51.100.23 port 36946 ssh2
+Mar 14 11:52:40 web01 sshd[45463]: Invalid user jenkins from 198.51.100.23 port 52807
+Mar 14 11:52:42 web01 sshd[28059]: Failed password for invalid user jenkins from 198.51.100.23 port 52807 ssh2
+Mar 14 12:00:00 web01 CRON[2981]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 12:15:00 web01 CRON[36387]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 12:30:00 web01 CRON[40318]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 12:45:00 web01 CRON[13590]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 13:00:00 web01 CRON[43028]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 13:06:27 web01 sshd[59990]: Accepted publickey for alice from 192.168.1.21 port 56131 ssh2
+Mar 14 13:06:27 web01 sshd[5282]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 14 13:06:57 web01 sudo[34121]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 13:15:00 web01 CRON[29670]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 13:30:00 web01 CRON[21115]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 13:38:07 web01 sshd[53148]: Accepted publickey for alice from 192.168.1.21 port 41220 ssh2
+Mar 14 13:38:07 web01 sshd[56826]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 14 13:38:37 web01 sudo[21560]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 13:38:45 web01 sshd[29176]: Accepted publickey for carol from 192.168.1.52 port 32808 ssh2
+Mar 14 13:38:45 web01 sshd[19841]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Mar 14 13:39:15 web01 sudo[49567]:    carol : TTY=pts/0 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 13:45:00 web01 CRON[51019]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 13:56:25 web01 sshd[44499]: Accepted publickey for alice from 192.168.1.21 port 50371 ssh2
+Mar 14 13:56:25 web01 sshd[2168]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 14 13:56:55 web01 sudo[55559]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 14:00:00 web01 CRON[62798]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 14:15:00 web01 CRON[63867]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 14:30:00 web01 CRON[36790]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 14:40:50 web01 sshd[26660]: Accepted publickey for alice from 192.168.1.21 port 50161 ssh2
+Mar 14 14:40:50 web01 sshd[46686]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 14 14:41:20 web01 sudo[14431]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 14:45:00 web01 CRON[21652]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 15:00:00 web01 CRON[52170]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 15:15:00 web01 CRON[27371]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 15:30:00 web01 CRON[58278]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 15:45:00 web01 CRON[24507]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 16:00:00 web01 CRON[15751]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 16:05:12 web01 sshd[17198]: Accepted publickey for root from 10.0.0.5 port 52503 ssh2
+Mar 14 16:15:00 web01 CRON[61113]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 16:30:00 web01 CRON[21006]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 16:33:11 web01 sshd[49913]: Accepted publickey for carol from 192.168.1.52 port 33305 ssh2
+Mar 14 16:33:11 web01 sshd[33418]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Mar 14 16:33:41 web01 sudo[47113]:    carol : TTY=pts/0 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 16:45:00 web01 CRON[59449]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 16:45:23 web01 sshd[51803]: Accepted publickey for alice from 192.168.1.21 port 40858 ssh2
+Mar 14 16:45:23 web01 sshd[55026]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 14 16:45:53 web01 sudo[22809]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 16:46:41 web01 sshd[41068]: Accepted publickey for bob from 192.168.1.34 port 44001 ssh2
+Mar 14 16:46:41 web01 sshd[64862]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Mar 14 16:47:11 web01 sudo[12848]:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 17:00:00 web01 CRON[29840]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 17:15:00 web01 CRON[39019]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 17:21:27 web01 sshd[37019]: Accepted publickey for bob from 192.168.1.34 port 44994 ssh2
+Mar 14 17:21:27 web01 sshd[4003]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Mar 14 17:21:57 web01 sudo[51855]:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 17:29:38 web01 sshd[36897]: Failed password for bob from 192.168.1.34 port 43171 ssh2
+Mar 14 17:29:43 web01 sshd[64536]: Accepted password for bob from 192.168.1.34 port 64435 ssh2
+Mar 14 17:29:43 web01 sshd[41545]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Mar 14 17:29:57 web01 sshd[32954]: Failed password for carol from 192.168.1.52 port 64229 ssh2
+Mar 14 17:30:00 web01 CRON[25841]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 17:30:09 web01 sshd[49149]: Accepted password for carol from 192.168.1.52 port 53108 ssh2
+Mar 14 17:30:09 web01 sshd[37593]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Mar 14 17:30:13 web01 sudo[64555]:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 17:30:39 web01 sudo[53323]:    carol : TTY=pts/0 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 17:41:16 web01 sshd[63117]: Failed password for carol from 192.168.1.52 port 38551 ssh2
+Mar 14 17:41:20 web01 sshd[21712]: Accepted password for carol from 192.168.1.52 port 41148 ssh2
+Mar 14 17:41:20 web01 sshd[54738]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Mar 14 17:41:50 web01 sudo[6139]:    carol : TTY=pts/0 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 17:45:00 web01 CRON[64287]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 17:49:02 web01 sshd[45276]: Failed password for bob from 192.168.1.34 port 33527 ssh2
+Mar 14 17:49:06 web01 sshd[13912]: Accepted password for bob from 192.168.1.34 port 42898 ssh2
+Mar 14 17:49:06 web01 sshd[7854]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Mar 14 17:49:36 web01 sudo[19672]:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Mar 14 18:00:00 web01 CRON[42716]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 18:15:00 web01 CRON[25917]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 18:30:00 web01 CRON[10441]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 18:45:00 web01 CRON[41872]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 19:00:00 web01 CRON[54762]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 19:15:00 web01 CRON[19063]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 19:30:00 web01 CRON[50977]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 19:45:00 web01 CRON[49909]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 20:00:00 web01 CRON[16513]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 20:15:00 web01 CRON[26259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 20:30:00 web01 CRON[54288]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 20:45:00 web01 CRON[47422]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 21:00:00 web01 CRON[6625]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 21:15:00 web01 CRON[31197]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 21:30:00 web01 CRON[46484]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 21:45:00 web01 CRON[1188]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 22:00:00 web01 CRON[23445]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 22:15:00 web01 CRON[6622]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 22:30:00 web01 CRON[56132]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 22:45:00 web01 CRON[62063]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 23:00:00 web01 CRON[19036]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 23:15:00 web01 CRON[33225]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 23:30:00 web01 CRON[35548]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 14 23:45:00 web01 CRON[54708]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
