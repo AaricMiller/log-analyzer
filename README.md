@@ -13,7 +13,7 @@ A command-line tool that finds attacks in Linux SSH auth logs and web server acc
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/log-analyzer.git
+git clone https://github.com/AaricMiller/log-analyzer.git
 cd log-analyzer
 python -m log_analyzer samples/auth.log samples/access.log --year 2026
 ```
